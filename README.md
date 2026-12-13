@@ -28,6 +28,10 @@ I build fast, conversion-focused storefronts and websites: custom Online Store 2
 
 More case studies on the [portfolio](https://designdeck.haseebahsan.workers.dev/work/).
 
+#### Code samples
+
+- [shopify-sections](https://github.com/ahsanhaseeb/shopify-sections): four Online Store 2.0 sections (sticky add to cart, accessible product tabs, FAQ + JSON-LD schema, cart upsell with a multi-currency free-shipping bar). Passes Theme Check.
+
 #### Open to
 
 Full-time remote roles as a **Shopify / front-end / WordPress developer**. Comfortable with English calls and can overlap with US & UK working hours.
