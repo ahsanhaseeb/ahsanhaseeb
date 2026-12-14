@@ -20,16 +20,20 @@ I build fast, conversion-focused storefronts and websites: custom Online Store 2
 
 | Store | What I built |
 |---|---|
-| [Carbon Control](https://carboncontrol.ca/) | Dark automotive Shopify storefront for custom steering wheels |
-| [John Masters Organics UK](https://www.johnmastersorganics.co.uk/) | Shopify Plus theme customisation and campaign sections |
-| [Leo Ricci](https://leoricci.com/) | Minimal, imagery-led fashion storefront |
-| [KROST New York](https://krostnewyork.com/) | Black-and-white streetwear theme built for drops |
-| [Sweet Zzz](https://sweetzzzmattress.com/) | Large organic-bedding catalogue with bundles and mega menu |
+| [Xelero](https://xelero.myshopify.com/) | Bold, story-led Shopify store for motion-control footwear (New Jersey, US) |
+| [The Grimm](https://thegrimm.com/) | Band website and merch store in one Shopify theme (US) |
+| [Cedrick McDonald](https://cedrickmcdonald.com/) | Cinematic, video-led Shopify experience for a New York fashion house |
+| [Evada Scooters](https://www.evada.com.au/) | Product-led store for an Australian electric-scooter brand |
+| [Avenue Man](https://avenueman.com/) | Men's haircare store from a New York celebrity hairstylist |
+| [Greenwhey](https://greenwhey.com/) | Conversion-focused homepage for an organic protein brand (France) |
+| [Alyssa's Cookies](https://alyssascookies.com/) | Healthy-snack store built for bundles and repeat orders |
+| [Abundance Ceremonial Cacao](https://ceremonial-cacao.io/) | Wellness store for organic, stone-ground drinking cacao |
 
 More case studies on the [portfolio](https://designdeck.haseebahsan.workers.dev/work/).
 
 #### Code samples
 
+- [nextjs-shopify-storefront](https://github.com/ahsanhaseeb/nextjs-shopify-storefront): headless Shopify storefront on Next.js 16, React 19, TypeScript and Tailwind v4. URL-driven variant selector, server-action cart with Shopify checkout, tagged caching cleared by a signed webhook, Product JSON-LD. Runs on mock.shop out of the box.
 - [shopify-sections](https://github.com/ahsanhaseeb/shopify-sections): four Online Store 2.0 sections (sticky add to cart, accessible product tabs, FAQ + JSON-LD schema, cart upsell with a multi-currency free-shipping bar). Passes Theme Check.
 
 #### Open to
